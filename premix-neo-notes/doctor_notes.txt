@@ -1,0 +1,34 @@
+Menghitung Premix Neo
+1. Hitung total kebutuhan cairan neo (lihat tabel hijau kebutuhan cairan berdasarkan usia dan bblr atau tidak)
+2. Hitung total minum anak (jika bayinya bisa)
+3. Hitung kebutuhan protein (nanti dia jadi amino steril)
+4. Hitung kebutuhan elektrolit dan nanti jadi sediaan apa
+Kebutuhan natrium 4mmol/kgbb/ hari --> 1mmol natrium = 0,5cc NS 3%
+Kebutuhan kalsium 5ml/kgbb/hari --> 1ml kalsium = 1 ml Calsium glukonas (jadi langsung kali 5 aja)
+Kebutuhan kalium 2mmol/kgbb/hari --> 1mmol kalium = 1cc KCl
+5. Sisa cairan diisi dengan D10%
+
+Misal By. Ny A/ 4 hari/ 3 kg - Aterm
+Minum 8x30cc
+
+1. Kebutuhan cairan: 130ccx3 = 390ml/hari
+2. Total minum = 240ml/hari
+3. Misal pada kasus ini dia dari DPJP tidak diberi protein = 0
+4. Elektrolit:
+Natrium = 4x3 = 12mmol/hari --> 12x 0,5 = 6ml NS 3%
+Kalsium = 5x3 = 15ml/hari --> 15ml Calsium glukonas
+Kalium = 2x3 = 6mmol/hari --> 6ml KCL
+5. D10% = 390 - 240 = 150ml
+
+Menghitung Dextrose Rate (ini kita pakai D10) = 
+Dextrosa rate = (berapa ml glukosanya x persentase) / total cairan perhari
+= 123 x 10 / 150
+= 8,2
+
+Menghitung GIR = (0,167 x Dextrose rate x Kecepatan cairan dalam per jam) / BB
+= 0,167 x 8,2 x (150/24) / 3
+= 0,167 x 8,2 x 6,2 / 3
+= 2,85
+
+Penulisan Premix
+D10% 123 cc + NS 3% 6cc + Ca Glukonas 15cc + KCl 6cc (Dx 8,2 GIR 2,85)
